@@ -1,3 +1,4 @@
+
 // 1. Afficher une alerte lorsqu'un utilisateur clique sur le bouton "Contactez le services cormerciales"
 document.querySelector('.btn').addEventListener('click', function (event) {
     alert("Merci de votre intérêt ! Vous serez redirigé vers la page de contact.");
